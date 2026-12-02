@@ -19,7 +19,7 @@ The association with the listed organization is credited to when a contribution 
 
 Funding
 --------
-Development and maintenance of the WEC-Sim code is funded by the U.S. Department of Energy's Water Power Technologies Office. WEC-Sim code development is a collaboration between the National Laboratory of the Rockies and Sandia National Laboratories.
+Development and maintenance of the WEC-Sim code is funded by the U.S. Department of Energy's Hydropower and Hydrokinetic Office. WEC-Sim code development is a collaboration between the National Laboratory of the Rockies and Sandia National Laboratories.
 
 The National Laboratory of the Rockies is a national laboratory of the U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy, operated by the Alliance for Energy Innovation, LLC. under contract No. DE-AC36-08GO28308.
 

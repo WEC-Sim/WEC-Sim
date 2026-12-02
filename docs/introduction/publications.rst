@@ -116,7 +116,7 @@ News Articles
 
 * January 2022 -  `Award-Winning Simulation Software Helps NASA and Close to 100 Wave Energy Developers Improve Sea-Faring Technology <https://www.nrel.gov/news/program/2022/wave-energy-converter-simulator.html>`_
 
-* March 2022 - Department of Energy Water Power Technologies Office (DOE WPTO), `Open-Source Wave Energy WEC-Sim Software Receives R&D 100 Award and Contributes to Space Exploration <https://www.energy.gov/eere/water/articles/open-source-wave-energy-wec-sim-software-receives-rd-100-award-and-contributes>`_
+* March 2022 - Department of Energy Hydropower and Hydrokinetic Office (DOE WPTO), `Open-Source Wave Energy WEC-Sim Software Receives R&D 100 Award and Contributes to Space Exploration <https://www.energy.gov/eere/water/articles/open-source-wave-energy-wec-sim-software-receives-rd-100-award-and-contributes>`_
 
 * July 2022 - R&D World, `R&D 100 winner of the day: WEC-Sim <https://www.rdworldonline.com/rd-100-winner-of-the-day-wec-sim/>`_
 
