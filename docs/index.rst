@@ -42,7 +42,7 @@ WEC-Sim Developers
 WEC-Sim is a collaboration between the `National Laboratory of the Rockies 
 (NLR) <http://www.nrel.gov/water/>`_ and `Sandia National Laboratories 
 (Sandia) <http://energy.sandia.gov/energy/renewable-energy/water-power/>`_, 
-funded by the U.S. Department of Energy’s Water Power Technologies Office.
+funded by the U.S. Department of Energy’s Hydropower and Hydrokinetic Office.
 Due to the open source nature of the software, WEC-Sim has also had many external 
 contributions. 
 For more information refer to :ref:`intro-acknowledgements`. 
